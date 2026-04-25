@@ -1,0 +1,19 @@
+{
+  "projects": [
+    {
+      "id": "1",
+      "name": "Projet Alpha",
+      "color": "#FF5733"
+    },
+    {
+      "id": "2",
+      "name": "Projet Beta",
+      "color": "#33FF57"
+    },
+    {
+      "id": "1777124049147",
+      "name": "Projet Gamma",
+      "color": "#495c69"
+    }
+  ]
+}
